@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hemat – Web Developer Bio</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: white;
+        animation: bgChange 20s infinite;
+        transition: background 2s;
+    }
+
+    @keyframes bgChange {
+        0% { background: red; }
+        25% { background: green; }
+        50% { background: black; }
+        75% { background: blue; }
+        100% { background: red; }
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+        padding-top: 40px;
+    }
+
+    h1, h2 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .profile-box {
+        text-align: center;
+        margin: 40px auto;
+        background: rgba(255,255,255,0.1);
+        padding: 25px;
+        border-radius: 20px;
+        width: 350px;
+    }
+
+    .circle-img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin: auto;
+        border: 5px solid white;
+    }
+
+    .circle-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .skill {
+        margin: 20px 0;
+    }
+
+    .skill-name {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .line {
+        width: 100%;
+        height: 8px;
+        background: rgba(255,255,255,0.3);
+        border-radius: 5px;
+        overflow: hidden;
+    }
+
+    .fill {
+        height: 100%;
+        background: white;
+        width: 0;
+        animation: loadSkill 3s forwards;
+    }
+
+    @keyframes loadSkill {
+        from { width: 0; }
+        to { width: var(--percent); }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Developer Section -->
+    <div class="profile-box">
+        <h1>Hemat – Web Developer</h1>
+        <div class="circle-img">
+            <img src="https://i.postimg.cc/XYmZ7wjy/IMG-20251013-205453-320.jpg">
+        </div>
+        <p><b>Age:</b> 16</p>
+        <p><b>Study:</b> 10th Grade</p>
+        <p><b>Nationality:</b> Afghan</p>
+
+        <h2>Skills</h2>
+
+        <div class="skill">
+            <div class="skill-name">Python – 5.20%</div>
+            <div class="line"><div class="fill" style="--percent: 5.20%;"></div></div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">Java – 3.50%</div>
+            <div class="line"><div class="fill" style="--percent: 3.50%;"></div></div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">HTML – 70.50%</div>
+            <div class="line"><div class="fill" style="--percent: 70.50%;"></div></div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">JavaScript – 24.60%</div>
+            <div class="line"><div class="fill" style="--percent: 24.60%;"></div></div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">PHP – 9.70%</div>
+            <div class="line"><div class="fill" style="--percent: 9.70%;"></div></div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">CSS – 23.50%</div>
+            <div class="line"><div class="fill" style="--percent: 23.50%;"></div></div>
+        </div>
+
+    </div>
+
+
+    <!-- Teacher Section -->
+    <div class="profile-box">
+        <h1>Sponsor Teacher</h1>
+        <div class="circle-img">
+            <img src="https://i.postimg.cc/XYmZ7wjy/IMG-20251013-205453-320.jpg">
+        </div>
+
+        <h2>Ghafour Alrahman Arian</h2>
+        <p><b>Profession:</b> English Language & Literature Teacher</p>
+        <p>
+            Teacher of English subject at Gharghasht High and Central School.  
+            He has extensive experience in English language and is the sponsor  
+            of the AFGGPT and Translator Web Application.  
+        </p>
+        <p><b>Special Thanks to Him</b></p>
+
+    </div>
+
+</div>
+
+</body>
+</html> 
